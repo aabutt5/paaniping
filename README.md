@@ -2,16 +2,16 @@
 
 **Never miss your lane's water turn again.**
 
-A one-page investor pitch for Innovation & Entrepreneurship, Assignment 1.
+A One-page investor pitch for Innovation & Entrepreneurship, Assignment 1.
 
-## Group Members
-
-| Name | Roll Number |
-|------|-------------|
+**Group Members:**
+| Name | Student ID |
+|---|---|
 | Malik Umar Awan | F2024376083 |
 | Khizar Rehman | F2024376070 |
 | Madikh Younas | F2024376077 |
 | Muhammad Abdullah | F2024376099 |
+| Tanya Tanzeen Khan | F2024376183 |
 
 **Course Instructor:** Professor Syed Ali Masood
 
