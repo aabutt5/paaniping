@@ -42,6 +42,6 @@ in the visitor's browser (localStorage). Money and impact figures are assumption
 that a pilot would need to test.
 
 ## Links
-- Repository: [(add link)](https://github.com/aabutt5/paaniping.git)
-- Live site: [(add link)](https://aabutt5.github.io/paaniping/)
+- Repository: [(Click here)](https://github.com/aabutt5/paaniping.git)
+- Live site: [(Click here)](https://aabutt5.github.io/paaniping/)
 - Demo video: (add link)
