@@ -2,20 +2,18 @@
 
 **Never miss your lane's water turn again.**
 
-**Innovation & Entrepreneurship — Assignment 1**
+A one-page investor pitch for Innovation & Entrepreneurship, Assignment 1.
 
-**Group Members:**
-| Name | Student ID |
-|---|---|
+## Group Members
+
+| Name | Roll Number |
+|------|-------------|
 | Malik Umar Awan | F2024376083 |
 | Khizar Rehman | F2024376070 |
 | Madikh Younas | F2024376077 |
 | Muhammad Abdullah | F2024376099 |
-| Tanya Tanzeen Khan | F2024376183 |
 
----
-
-A One-page investor pitch for Innovation & Entrepreneurship, Assignment 1.
+**Course Instructor:** Professor Syed Ali Masood
 
 ## Problem and solution
 Water supply can arrive at irregular hours, so households miss it. A lane captain
@@ -42,6 +40,6 @@ in the visitor's browser (localStorage). Money and impact figures are assumption
 that a pilot would need to test.
 
 ## Links
-- Repository: [(Click here)](https://github.com/aabutt5/paaniping.git)
-- Live site: [(Click here)](https://aabutt5.github.io/paaniping/)
+- Repository: (add link)
+- Live site: (add link)
 - Demo video: (add link)
