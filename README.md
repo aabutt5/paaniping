@@ -42,4 +42,4 @@ that a pilot would need to test.
 ## Links
 - Repository: [(Click Here)](https://github.com/aabutt5/paaniping.git)
 - Live site: [(Click here)](https://aabutt5.github.io/paaniping/)
-- Demo video: (add link)
+- Demo video: [(Click Here)](https://drive.google.com/drive/folders/1wm1mT-WS45xiORH-cDWfbvu9MdtYyUQN)
